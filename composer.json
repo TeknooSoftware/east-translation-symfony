@@ -29,7 +29,7 @@
     "require": {
         "ext-simplexml" : "*",
         "ext-mongodb" : "*",
-        "doctrine/mongodb-odm": "^2.15.2",
+        "doctrine/mongodb-odm": "^2.18",
         "doctrine/mongodb-odm-bundle": "^5.5.1",
         "doctrine/persistence": "^4.1.1",
         "php-di/php-di": "^7.1.1",
@@ -38,7 +38,7 @@
         "teknoo/east-common-symfony": "^4.5",
         "teknoo/east-foundation-symfony": "^9.0.3",
         "teknoo/recipe": "^7.2.2",
-        "teknoo/east-translation": "^2.1"
+        "teknoo/east-translation": "^2.2"
     },
     "require-dev": {
         "roave/security-advisories": "dev-latest"
